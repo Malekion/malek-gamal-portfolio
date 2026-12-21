@@ -119,6 +119,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .chip{font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:#c9cede;display:inline-flex;align-items:center;gap:7px}
 .chip.role{border-color:rgba(255,62,157,.45);color:var(--pink)}
 .chip .lg{height:15px}
+.lgw{filter:none!important;opacity:1!important;background:#fff;border-radius:6px;padding:3px 7px;height:22px!important;width:auto;box-sizing:content-box}
+.chip.chl{padding:0;border:0;background:transparent}
+.chip.chl .lgw{height:26px!important;padding:5px 10px;border-radius:9px}
 .case ul{list-style:none;display:grid;gap:8px}
 .case li{color:var(--muted);padding-left:20px;position:relative;font-size:15px}
 .case li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:2px;background:var(--cyan)}
@@ -148,7 +151,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .item i{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--dim)}
 
 /* camera */
-.camera{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.camera{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px;max-width:820px}
 .cam{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;overflow:hidden}
 .cam-img{margin:-24px -24px 18px;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line)}
 .cam-img img{width:100%;height:100%;object-fit:cover}
@@ -367,10 +370,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="case-body">
           <span class="yr">2026 · Egypt International Exhibition Center</span>
           <h3>Insomnia Egypt: three booths</h3>
-          <div class="meta"><span class="chip role">Operations lead</span><span class="chip"><img class="lg" src="img/logos/redbull.svg" alt="">Red Bull</span><span class="chip"><img class="lg" src="img/logos/vodafone.svg" alt="">Vodafone</span></div>
+          <div class="meta"><span class="chip role">Operations lead</span><span class="chip chl"><img class="lg lgw" src="img/brands/redbull.png" alt="Red Bull"></span><span class="chip chl"><img class="lg lgw" src="img/brands/vodafone.png" alt="Vodafone"></span></div>
           <div class="kpis"><div><b>3</b><span>booths at once</span></div><div><b>3</b><span>show days</span></div><div><b>25K+</b><span>festival visitors</span></div></div>
         </div>
-        <div class="case-media"><img src="img/insomnia-crew.jpg" alt="The Red Bull Gaming Ground crew at Insomnia Egypt 2026"><div class="brandbar"><span><img class="lg" src="img/logos/redbull.svg" alt="">Red Bull</span><span><img class="lg" src="img/logos/vodafone.svg" alt="">Vodafone</span></div></div>
+        <div class="case-media"><img src="img/insomnia-crew.jpg" alt="The Red Bull Gaming Ground crew at Insomnia Egypt 2026"></div>
       </article>
 
       <article class="case">
@@ -387,7 +390,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="case-body">
           <span class="yr">2026 · Universities across Egypt</span>
           <h3>Red Bull Wings Cup</h3>
-          <div class="meta"><span class="chip role">Operations lead</span><span class="chip"><img class="lg" src="img/logos/ea.svg" alt="">EA SPORTS FC</span></div>
+          <div class="meta"><span class="chip role">Operations lead</span><span class="chip chl"><img class="lg lgw" src="img/brands/redbull.png" alt="Red Bull"></span><span class="chip chl"><img class="lg lgw" src="img/brands/eafc.png" alt="EA SPORTS FC"></span></div>
           <div class="kpis"><div><b>18</b><span>universities</span></div><div><b>2</b><span>booth formats</span></div></div>
         </div>
         <div class="case-media"><img src="img/wings-team.jpg" alt="Red Bull Wings Cup crew and players on stage" style="object-position:50% 40%"></div>
@@ -408,8 +411,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="items">
           <div class="item"><span class="ic ici"><img src="img/brands/redbull.png" alt=""></span><b>Red Bull Gaming Ground</b><i>2026</i></div>
           <div class="item"><span class="ic ici"><img src="img/brands/samsung.png" alt=""></span><b>Samsung × Call of Duty</b><i>2026</i></div>
-          <div class="item"><span class="ic ici"><img src="img/logos/valorant.svg" alt=""></span><b>VALORANT PC Café activations</b><i>2026</i></div>
-          <div class="item"><span class="ic ici"><img src="img/logos/leagueoflegends.svg" alt=""></span><b>LoL Worlds watch party, MUST</b><i>2026</i></div>
+          <div class="item"><span class="ic ici"><img src="img/brands/valorant.png" alt=""></span><b>VALORANT PC Café activations</b><i>2026</i></div>
+          <div class="item"><span class="ic ici"><img src="img/brands/leagueoflegends.png" alt=""></span><b>LoL Worlds watch party, MUST</b><i>2026</i></div>
           <div class="item"><span class="ic ici"><img src="img/brands/redbull.png" alt=""></span><b>Red Bull Login</b><i>2024</i></div>
           <div class="item"><span class="ic ici"><img src="img/brands/kfc.png" alt=""></span><b>KFC Chicken Wingers</b><i>2023</i></div>
           <div class="item"><span class="ic ici"><img src="img/brands/pubg.png" alt=""></span><b>PUBG Best Duo &amp; Chaos Duo</b><i>2024</i></div>
@@ -420,7 +423,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="col">
         <span class="mono">Organizing</span><h3>Tournaments</h3>
         <div class="item"><span class="ic ici"><img src="img/brands/intel.png" alt=""></span><b>Intel Arabian Cup</b><i>2022</i></div>
-        <div class="item"><span class="ic ici"><img src="img/logos/valorant.svg" alt=""></span><b>Red Bull Campus Clutch</b><i>2022</i></div>
+        <div class="item"><span class="ic ici"><img src="img/brands/redbull.png" alt=""></span><b>Red Bull Campus Clutch</b><i>2022</i></div>
         <div class="item"><span class="ic ici"><img src="img/brands/redbull.png" alt=""></span><b>Red Bull Solo Q</b><i>2024–25</i></div>
         <div class="item"><span class="ic ici"><img src="img/brands/redbull.png" alt=""></span><b>Red Bull ProSeed</b><i>2024</i></div>
         <div class="item"><span class="ic ici"><img src="img/brands/redbull.png" alt=""></span><b>Red Bull Home Ground</b><i>2025</i></div>
@@ -429,13 +432,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
       <div class="col">
         <span class="mono">Production &amp; systems</span><h3>Broadcast &amp; more</h3>
-        <div class="item"><span class="ic ici"><img src="img/logos/leagueoflegends.svg" alt=""></span><b>ARC stream, Arabian Regional Cup</b><i>2026</i></div>
+        <div class="item"><span class="ic ici"><img src="img/brands/leagueoflegends.png" alt=""></span><b>ARC stream, Arabian Regional Cup</b><i>2026</i></div>
         <div class="item"><span class="ic ici"><img src="img/brands/kfc.png" alt=""></span><b>Stream director, Chicken Wingers</b><i>2023</i></div>
         <div class="item"><span class="ic ici"><img src="img/brands/riotgames.png" alt=""></span><b>Data operator, Riot &amp; PUBG streams</b><i>2022</i></div>
-        <div class="item"><span class="ic">GL</span><b>The Blind Pick Show</b><i></i></div>
-        <div class="item"><span class="ic">GL</span><b>GL Arena venue operations</b><i>2024</i></div>
-        <div class="item"><span class="ic">WP</span><b>Warpros platform setup</b><i>2025</i></div>
-        <div class="item"><span class="ic">HR</span><b>Scenario-based recruitment system</b><i>2022–26</i></div>
+        <div class="item"><span class="ic ici"><img src="img/brands/gamerslounge.png" alt=""></span><b>The Blind Pick Show</b><i></i></div>
+        <div class="item"><span class="ic ici"><img src="img/brands/gamerslounge.png" alt=""></span><b>GL Arena venue operations</b><i>2024</i></div>
+        <div class="item"><span class="ic ici"><img src="img/brands/fwz.png" alt=""></span><b>Warpros platform setup</b><i>2025</i></div>
+        <div class="item"><span class="ic ici"><img src="img/brands/fwz.png" alt=""></span><b>Scenario-based recruitment system</b><i>2022–26</i></div>
       </div>
     </div>
   </div>
@@ -448,7 +451,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="camera">
       <div class="cam"><div class="cam-img"><img src="img/host-sonaa.jpg" alt="Malek hosting صناع الفوضى on set"></div><span class="mono">Host · 2026</span><h3><span class="ar">صناع الفوضى</span></h3></div>
       <div class="cam"><div class="cam-img"><img src="img/egycon-mc.jpg" alt="Malek MCing on the Egycon stage" style="object-position:50% 45%"></div><span class="mono">MC · 2024 – now</span><h3>Egycon</h3></div>
-      <div class="cam"><div class="cam-img"><img src="img/midterm.jpg" alt="ESS stage as seen in the TV series Midterm" style="object-position:30% 50%"></div><span class="mono">On screen · 2026</span><h3><em>Midterm</em> (TV)</h3></div>
     </div>
   </div>
 </section>
